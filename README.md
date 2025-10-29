@@ -18,3 +18,28 @@ If you are developing a production application, we recommend using TypeScript wi
 
  ## Chatgpt Link
  [chatgpt conversation]---(https://chatgpt.com/share/6901bbae-ef90-8008-bb84-a41d3bec2eaf)
+
+
+ ## Live Demo
+ (https://book-finder-wheat-five.vercel.app/)
+
+ ##  About
+A web app that allows users to search books using the Open Library API.
+
+## Tech Stack
+- React
+- CSS 
+- Open Library Search API
+
+- ## Features
+✔ Search any book by title  
+✔ Display book results with cover & details  
+✔ Handles loading & no-book-found cases
+
+##  API Used
+https://openlibrary.org/search.json?title={bookTitle}
+
+##  Project Setup
+```bash
+npm install
+npm start
